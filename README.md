@@ -22,8 +22,8 @@ The program was tested with 20 automated test cases covering normal and invalid 
 
 ## How to run
 1. Install the Java JDK.
-2. Compile: `javac YourClassName.java`
-3. Run: `java YourClassName`
+2. Compile: `java LibraryTracker.java`
+3. Run: `java LibraryTracker`
 
 ## Author
 Tracey Smith
